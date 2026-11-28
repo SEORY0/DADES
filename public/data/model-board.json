@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-11-28T16:24:28.078Z",
+  "fetchedAt": "2026-11-28T22:35:32.650Z",
   "sources": [
     {
       "id": "openrouter-catalog",
       "label": "OpenRouter catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "version": null,
-      "observedAt": "2026-11-28T16:24:28.078Z",
-      "lastSuccessAt": "2026-11-28T16:24:28.078Z",
+      "observedAt": "2026-11-28T22:35:32.650Z",
+      "lastSuccessAt": "2026-11-28T22:35:32.650Z",
       "status": "ok",
       "note": "476 text-output OpenRouter entries, including aliases and variants; not the whole market. Base prices are USD per million tokens; provider and context-tier prices can differ."
     },
@@ -27,8 +27,8 @@
       "label": "Artificial Analysis Coding Agent Index",
       "url": "https://artificialanalysis.ai/agents/coding-agents",
       "version": "2.1",
-      "observedAt": "2026-11-28T16:24:28.078Z",
-      "lastSuccessAt": "2026-11-28T16:24:28.078Z",
+      "observedAt": "2026-11-28T22:35:32.650Z",
+      "lastSuccessAt": "2026-11-28T22:35:32.650Z",
       "status": "ok",
       "note": "Direct AA public leaderboard v2.1; 26 catalog models matched from 65 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
     },
@@ -58,7 +58,7 @@
       "url": "https://openrouter.ai/rankings",
       "version": null,
       "observedAt": "2026-11-27T00:00:00.000Z",
-      "lastSuccessAt": "2026-11-28T16:24:28.078Z",
+      "lastSuccessAt": "2026-11-28T22:35:32.650Z",
       "status": "ok",
       "note": "Published seven-day OpenRouter prompt + completion tokens through 2026-11-27 (UTC daily buckets). 18/20 published ranking rows mapped; unlisted models are unknown, not zero. Private and provider-direct traffic are excluded. Previous-week totals and daily history are not supplied."
     }
@@ -5877,7 +5877,7 @@
       "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "context": 1048576,
       "inputPrice": 0.2403,
-      "outputPrice": 8.402299999999999,
+      "outputPrice": 8.1523,
       "intelligence": 46.0026236744189,
       "coding": 48.638030574562805,
       "agentic": null,
@@ -6220,7 +6220,7 @@
       "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
       "context": 262144,
       "inputPrice": 0.5,
-      "outputPrice": 2.2,
+      "outputPrice": 2.1500000000000004,
       "intelligence": 11.7592726308177,
       "coding": null,
       "agentic": null,

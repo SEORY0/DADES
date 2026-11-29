@@ -1,16 +1,16 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-11-29T03:15:23.801Z",
+  "fetchedAt": "2026-11-29T12:31:00.726Z",
   "sources": [
     {
       "id": "openrouter-catalog",
       "label": "OpenRouter catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "version": null,
-      "observedAt": "2026-11-29T03:15:23.801Z",
-      "lastSuccessAt": "2026-11-29T03:15:23.801Z",
+      "observedAt": "2026-11-29T12:31:00.726Z",
+      "lastSuccessAt": "2026-11-29T12:31:00.726Z",
       "status": "ok",
-      "note": "476 text-output OpenRouter entries, including aliases and variants; not the whole market. Base prices are USD per million tokens; provider and context-tier prices can differ."
+      "note": "475 text-output OpenRouter entries, including aliases and variants; not the whole market. Base prices are USD per million tokens; provider and context-tier prices can differ."
     },
     {
       "id": "aa-intelligence",
@@ -27,8 +27,8 @@
       "label": "Artificial Analysis Coding Agent Index",
       "url": "https://artificialanalysis.ai/agents/coding-agents",
       "version": "2.1",
-      "observedAt": "2026-11-29T03:15:23.801Z",
-      "lastSuccessAt": "2026-11-29T03:15:23.801Z",
+      "observedAt": "2026-11-29T12:31:00.726Z",
+      "lastSuccessAt": "2026-11-29T12:31:00.726Z",
       "status": "ok",
       "note": "Direct AA public leaderboard v2.1; 26 catalog models matched from 65 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
     },
@@ -58,7 +58,7 @@
       "url": "https://openrouter.ai/rankings",
       "version": null,
       "observedAt": "2026-11-28T00:00:00.000Z",
-      "lastSuccessAt": "2026-11-29T03:15:23.801Z",
+      "lastSuccessAt": "2026-11-29T12:31:00.726Z",
       "status": "ok",
       "note": "Published seven-day OpenRouter prompt + completion tokens through 2026-11-28 (UTC daily buckets). 18/20 published ranking rows mapped; unlisted models are unknown, not zero. Private and provider-direct traffic are excluded. Previous-week totals and daily history are not supplied."
     }
@@ -2796,7 +2796,7 @@
         "agent": "DeepSeek Harness",
         "version": "2.1",
         "score": 36.8337115781471,
-        "costPerTask": 0.320957200254155,
+        "costPerTask": 0.320957200254154,
         "timePerTask": 1886.65473300206,
         "url": "https://artificialanalysis.ai/agents/coding-agents"
       },
@@ -5694,29 +5694,6 @@
       "context": 32000,
       "inputPrice": 0.3,
       "outputPrice": 2.5,
-      "intelligence": null,
-      "coding": null,
-      "agentic": null,
-      "aaIntelligence": null,
-      "aaCoding": null,
-      "speed": null,
-      "latency": null,
-      "speedProvider": null,
-      "speedRequests": null,
-      "speedWindow": null,
-      "terminalBench": null,
-      "tokens7d": null,
-      "previousTokens7d": null,
-      "dailyTokens": []
-    },
-    {
-      "id": "moonshotai/kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "provider": "Moonshot AI",
-      "url": "https://openrouter.ai/moonshotai/kimi-k2",
-      "context": 131072,
-      "inputPrice": 0.5700000000000001,
-      "outputPrice": 2.3,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -9917,8 +9894,8 @@
       "provider": "Qwen",
       "url": "https://openrouter.ai/qwen/qwen3.5-9b",
       "context": 262144,
-      "inputPrice": 0.077,
-      "outputPrice": 0.113,
+      "inputPrice": 0.08499999999999999,
+      "outputPrice": 0.125,
       "intelligence": null,
       "coding": null,
       "agentic": null,

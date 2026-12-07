@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-12-07T00:07:35.574Z",
+  "fetchedAt": "2026-12-07T08:53:28.593Z",
   "sources": [
     {
       "id": "openrouter-catalog",
       "label": "OpenRouter catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "version": null,
-      "observedAt": "2026-12-07T00:07:35.574Z",
-      "lastSuccessAt": "2026-12-07T00:07:35.574Z",
+      "observedAt": "2026-12-07T08:53:28.593Z",
+      "lastSuccessAt": "2026-12-07T08:53:28.593Z",
       "status": "ok",
       "note": "464 text-output OpenRouter entries, including aliases and variants; not the whole market. Base prices are USD per million tokens; provider and context-tier prices can differ."
     },
@@ -27,8 +27,8 @@
       "label": "Artificial Analysis Coding Agent Index",
       "url": "https://artificialanalysis.ai/agents/coding-agents",
       "version": "2.1",
-      "observedAt": "2026-12-07T00:07:35.574Z",
-      "lastSuccessAt": "2026-12-07T00:07:35.574Z",
+      "observedAt": "2026-12-07T08:53:28.593Z",
+      "lastSuccessAt": "2026-12-07T08:53:28.593Z",
       "status": "ok",
       "note": "Direct AA public leaderboard v2.1; 25 catalog models matched from 67 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
     },
@@ -57,10 +57,10 @@
       "label": "OpenRouter usage rankings",
       "url": "https://openrouter.ai/rankings",
       "version": null,
-      "observedAt": "2026-12-05T00:00:00.000Z",
-      "lastSuccessAt": "2026-12-07T00:07:35.574Z",
+      "observedAt": "2026-12-06T00:00:00.000Z",
+      "lastSuccessAt": "2026-12-07T08:53:28.593Z",
       "status": "ok",
-      "note": "Published seven-day OpenRouter prompt + completion tokens through 2026-12-05 (UTC daily buckets). 18/20 published ranking rows mapped; unlisted models are unknown, not zero. Private and provider-direct traffic are excluded. Previous-week totals and daily history are not supplied."
+      "note": "Published seven-day OpenRouter prompt + completion tokens through 2026-12-06 (UTC daily buckets). 17/20 published ranking rows mapped; unlisted models are unknown, not zero. Private and provider-direct traffic are excluded. Previous-week totals and daily history are not supplied."
     }
   ],
   "terminalBench": {
@@ -705,7 +705,7 @@
       "provider": "DeepSeek",
       "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
       "context": 1048576,
-      "inputPrice": 0.2379,
+      "inputPrice": 0.3,
       "outputPrice": 4.4,
       "intelligence": null,
       "coding": null,
@@ -1702,7 +1702,7 @@
       "speedRequests": 341436,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 3275317535320,
+      "tokens7d": 3317049687453,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -2132,7 +2132,7 @@
         "effort": "max",
         "date": "2026-09-22"
       },
-      "tokens7d": 8657077376574,
+      "tokens7d": 9207325312302,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -2326,7 +2326,7 @@
         "effort": "max",
         "date": "2026-09-28"
       },
-      "tokens7d": 3090956023734,
+      "tokens7d": 3083896768882,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -2354,13 +2354,13 @@
       "dailyTokens": []
     },
     {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "provider": "Baidu",
-      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
       "context": 1024000,
-      "inputPrice": 0,
-      "outputPrice": 0,
+      "inputPrice": 0.28,
+      "outputPrice": 1.13,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -2372,7 +2372,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 2994657215665,
+      "tokens7d": null,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -2843,7 +2843,7 @@
       "speedRequests": 255951,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 2499036917891,
+      "tokens7d": 2413753227744,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -2922,7 +2922,7 @@
       "provider": "DeepSeek",
       "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "context": 1048576,
-      "inputPrice": 0.2379,
+      "inputPrice": 0.3,
       "outputPrice": 4.4,
       "intelligence": 23.0632981493003,
       "coding": null,
@@ -2969,7 +2969,7 @@
       "speedRequests": 138038,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 13401990897844,
+      "tokens7d": 13333829304242,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -3013,7 +3013,7 @@
       "speedRequests": 369806,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 97354437334091,
+      "tokens7d": 85893787488115,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -3972,7 +3972,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 4014930128608,
+      "tokens7d": 3617588306700,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -4166,8 +4166,8 @@
       "provider": "Google",
       "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "context": 262144,
-      "inputPrice": 0.0675,
-      "outputPrice": 0.22499999999999998,
+      "inputPrice": 0.09,
+      "outputPrice": 0.3,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -4975,7 +4975,7 @@
       "speedRequests": 81809,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 3386850166236,
+      "tokens7d": 3386787172749,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -5189,8 +5189,8 @@
       "provider": "MiniMax",
       "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "context": 1048576,
-      "inputPrice": 0.075,
-      "outputPrice": 0.3,
+      "inputPrice": 0.15,
+      "outputPrice": 0.6,
       "intelligence": 28.9095214290458,
       "coding": null,
       "agentic": null,
@@ -5213,7 +5213,7 @@
       "speedRequests": 12786,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 4705101059847,
+      "tokens7d": 4764118103212,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -5864,7 +5864,7 @@
       "speedRequests": 30765,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 4850382378639,
+      "tokens7d": 4783564067586,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -6151,7 +6151,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 4620183779110,
+      "tokens7d": 4629476913897,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -6265,7 +6265,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 2865560875881,
+      "tokens7d": 2926550648889,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -7855,7 +7855,7 @@
         "effort": "max",
         "date": "2026-09-22"
       },
-      "tokens7d": 7379019349704,
+      "tokens7d": 7415849402034,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -8389,7 +8389,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 2326261368853,
+      "tokens7d": 2479109510936,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -9733,8 +9733,8 @@
       "provider": "Qwen",
       "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
       "context": 262144,
-      "inputPrice": 0.117,
-      "outputPrice": 0.875,
+      "inputPrice": 0.12,
+      "outputPrice": 0.8999999999999999,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -10738,7 +10738,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 12150215802317,
+      "tokens7d": 10745700185009,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -11395,8 +11395,8 @@
       "provider": "Xiaomi",
       "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
       "context": 1048576,
-      "inputPrice": 0.25,
-      "outputPrice": 0.5,
+      "inputPrice": 0.5,
+      "outputPrice": 1,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -11768,7 +11768,7 @@
         "effort": "max",
         "date": "2026-08-14"
       },
-      "tokens7d": 4016484913774,
+      "tokens7d": 3991716042795,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -11818,7 +11818,7 @@
         "effort": "none",
         "date": "2026-08-26"
       },
-      "tokens7d": 12297886005436,
+      "tokens7d": 11993791170403,
       "previousTokens7d": null,
       "dailyTokens": []
     },

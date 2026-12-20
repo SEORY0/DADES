@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-12-20T01:50:11.342Z",
+  "fetchedAt": "2026-12-20T07:57:08.340Z",
   "sources": [
     {
       "id": "openrouter-catalog",
       "label": "OpenRouter catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "version": null,
-      "observedAt": "2026-12-20T01:50:11.342Z",
-      "lastSuccessAt": "2026-12-20T01:50:11.342Z",
+      "observedAt": "2026-12-20T07:57:08.340Z",
+      "lastSuccessAt": "2026-12-20T07:57:08.340Z",
       "status": "ok",
       "note": "479 text-output OpenRouter entries, including aliases and variants; not the whole market. Base prices are USD per million tokens; provider and context-tier prices can differ."
     },
@@ -27,10 +27,10 @@
       "label": "Artificial Analysis Coding Agent Index",
       "url": "https://artificialanalysis.ai/agents/coding-agents",
       "version": "2.1",
-      "observedAt": "2026-12-20T01:50:11.342Z",
-      "lastSuccessAt": "2026-12-20T01:50:11.342Z",
+      "observedAt": "2026-12-20T07:57:08.340Z",
+      "lastSuccessAt": "2026-12-20T07:57:08.340Z",
       "status": "ok",
-      "note": "Direct AA public leaderboard v2.1; 32 catalog models matched from 63 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
+      "note": "Direct AA public leaderboard v2.1; 33 catalog models matched from 64 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
     },
     {
       "id": "terminal-bench",
@@ -4199,8 +4199,8 @@
         "agent": "Antigravity CLI",
         "version": "2.1",
         "score": 50.1167394373846,
-        "costPerTask": 1.734469415922226,
-        "timePerTask": 898.433927826654,
+        "costPerTask": 1.7177862539556878,
+        "timePerTask": 941.643099543825,
         "url": "https://artificialanalysis.ai/agents/coding-agents"
       },
       "speed": null,
@@ -5219,10 +5219,20 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "intelligence": null,
-      "coding": null,
+      "coding": 35.7851900727707,
       "agentic": null,
       "aaIntelligence": null,
-      "aaCoding": null,
+      "aaCoding": {
+        "id": "0c70e3c51d322e52abf51babf61600ed",
+        "name": "Muse Glimmer 1.5 (Xhigh)",
+        "provider": "Meta",
+        "agent": "Muse Code",
+        "version": "2.1",
+        "score": 35.7851900727707,
+        "costPerTask": null,
+        "timePerTask": 2107.55576526013,
+        "url": "https://artificialanalysis.ai/agents/coding-agents"
+      },
       "speed": null,
       "latency": null,
       "speedProvider": null,

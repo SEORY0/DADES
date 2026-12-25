@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-12-24T21:28:01.530Z",
+  "fetchedAt": "2026-12-25T01:44:05.483Z",
   "sources": [
     {
       "id": "openrouter-catalog",
       "label": "OpenRouter catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "version": null,
-      "observedAt": "2026-12-24T21:28:01.530Z",
-      "lastSuccessAt": "2026-12-24T21:28:01.530Z",
+      "observedAt": "2026-12-25T01:44:05.483Z",
+      "lastSuccessAt": "2026-12-25T01:44:05.483Z",
       "status": "ok",
       "note": "489 text-output OpenRouter entries, including aliases and variants; not the whole market. Base prices are USD per million tokens; provider and context-tier prices can differ."
     },
@@ -27,8 +27,8 @@
       "label": "Artificial Analysis Coding Agent Index",
       "url": "https://artificialanalysis.ai/agents/coding-agents",
       "version": "2.1",
-      "observedAt": "2026-12-24T21:28:01.530Z",
-      "lastSuccessAt": "2026-12-24T21:28:01.530Z",
+      "observedAt": "2026-12-25T01:44:05.483Z",
+      "lastSuccessAt": "2026-12-25T01:44:05.483Z",
       "status": "ok",
       "note": "Direct AA public leaderboard v2.1; 36 catalog models matched from 75 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
     },
@@ -57,10 +57,10 @@
       "label": "OpenRouter usage rankings",
       "url": "https://openrouter.ai/rankings",
       "version": null,
-      "observedAt": "2026-12-23T00:00:00.000Z",
-      "lastSuccessAt": "2026-12-24T21:28:01.530Z",
+      "observedAt": "2026-12-24T00:00:00.000Z",
+      "lastSuccessAt": "2026-12-25T01:44:05.483Z",
       "status": "ok",
-      "note": "Published seven-day OpenRouter prompt + completion tokens through 2026-12-23 (UTC daily buckets). 18/20 published ranking rows mapped; unlisted models are unknown, not zero. Private and provider-direct traffic are excluded. Previous-week totals and daily history are not supplied."
+      "note": "Published seven-day OpenRouter prompt + completion tokens through 2026-12-24 (UTC daily buckets). 18/20 published ranking rows mapped; unlisted models are unknown, not zero. Private and provider-direct traffic are excluded. Previous-week totals and daily history are not supplied."
     }
   ],
   "terminalBench": {
@@ -659,8 +659,8 @@
       "provider": "DeepSeek",
       "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
       "context": 1048576,
-      "inputPrice": 0.02,
-      "outputPrice": 0.09999999999999999,
+      "inputPrice": 0.01,
+      "outputPrice": 0.12,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -705,8 +705,8 @@
       "provider": "DeepSeek",
       "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
       "context": 1048576,
-      "inputPrice": 0.66,
-      "outputPrice": 1.9800000000000002,
+      "inputPrice": 1.32,
+      "outputPrice": 3.9600000000000004,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -1817,7 +1817,7 @@
       "speedRequests": 341436,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 3240741447987,
+      "tokens7d": 3104160479175,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -2247,7 +2247,7 @@
         "effort": "max",
         "date": "2026-09-22"
       },
-      "tokens7d": 7514453625361,
+      "tokens7d": 6761450602257,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -2497,7 +2497,7 @@
         "effort": "max",
         "date": "2026-09-28"
       },
-      "tokens7d": 2832768831303,
+      "tokens7d": 2542534492715,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -3136,8 +3136,8 @@
       "provider": "DeepSeek",
       "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "context": 1048576,
-      "inputPrice": 0.87894,
-      "outputPrice": 1.5146000000000002,
+      "inputPrice": 0.8899999999999999,
+      "outputPrice": 1.5069,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -3159,8 +3159,8 @@
       "provider": "DeepSeek",
       "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "context": 1048576,
-      "inputPrice": 0.66,
-      "outputPrice": 1.9800000000000002,
+      "inputPrice": 1.32,
+      "outputPrice": 3.9600000000000004,
       "intelligence": 23.0632981493003,
       "coding": null,
       "agentic": null,
@@ -3206,7 +3206,7 @@
       "speedRequests": 138038,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 11388429388893,
+      "tokens7d": 11183017753333,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -3250,7 +3250,7 @@
       "speedRequests": 369806,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 37061682489031,
+      "tokens7d": 33793868966496,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -3306,8 +3306,8 @@
       "provider": "DeepSeek",
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "context": 1048576,
-      "inputPrice": 0.02,
-      "outputPrice": 0.09999999999999999,
+      "inputPrice": 0.01,
+      "outputPrice": 0.12,
       "intelligence": null,
       "coding": 48.9892345497991,
       "agentic": null,
@@ -3329,7 +3329,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 124249722158687,
+      "tokens7d": 110281246803138,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -4311,7 +4311,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 3125714510310,
+      "tokens7d": 3011896285242,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -5364,7 +5364,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 6141986251783,
+      "tokens7d": 6313789926977,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -5742,8 +5742,8 @@
       "provider": "MiniMax",
       "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "context": 1048576,
-      "inputPrice": 0.075,
-      "outputPrice": 0.3,
+      "inputPrice": 0.15,
+      "outputPrice": 0.6,
       "intelligence": 28.9095214290458,
       "coding": null,
       "agentic": null,
@@ -5766,7 +5766,7 @@
       "speedRequests": 12786,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 2902866608550,
+      "tokens7d": 2793995110226,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -5960,7 +5960,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 2270328183938,
+      "tokens7d": 2629764883703,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -6506,7 +6506,7 @@
       "speedRequests": 30765,
       "speedWindow": 30,
       "terminalBench": null,
-      "tokens7d": 4841874179576,
+      "tokens7d": 5034403262153,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -6884,7 +6884,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 4102359234747,
+      "tokens7d": 3991994061595,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -8336,7 +8336,7 @@
         "effort": "max",
         "date": "2026-09-22"
       },
-      "tokens7d": 7870279386935,
+      "tokens7d": 7605367828007,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -8893,7 +8893,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 2471867634232,
+      "tokens7d": 2267503579278,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -10735,7 +10735,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": null,
+      "tokens7d": 2163870426947,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -11400,7 +11400,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 6515788170238,
+      "tokens7d": 5844978756526,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -12396,7 +12396,7 @@
         "effort": "max",
         "date": "2026-08-14"
       },
-      "tokens7d": 2485405618023,
+      "tokens7d": 2439625512604,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -12446,7 +12446,7 @@
         "effort": "none",
         "date": "2026-08-26"
       },
-      "tokens7d": 7373451374034,
+      "tokens7d": 6850838663904,
       "previousTokens7d": null,
       "dailyTokens": []
     },
@@ -12653,7 +12653,7 @@
       "speedRequests": null,
       "speedWindow": null,
       "terminalBench": null,
-      "tokens7d": 2570071876602,
+      "tokens7d": null,
       "previousTokens7d": null,
       "dailyTokens": []
     },

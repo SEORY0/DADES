@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
-  "fetchedAt": "2026-12-31T18:37:39.555Z",
+  "fetchedAt": "2027-01-01T00:20:07.740Z",
   "sources": [
     {
       "id": "openrouter-catalog",
       "label": "OpenRouter catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "version": null,
-      "observedAt": "2026-12-31T18:37:39.555Z",
-      "lastSuccessAt": "2026-12-31T18:37:39.555Z",
+      "observedAt": "2027-01-01T00:20:07.740Z",
+      "lastSuccessAt": "2027-01-01T00:20:07.740Z",
       "status": "ok",
       "note": "489 text-output OpenRouter entries, including aliases and variants; not the whole market. Base prices are USD per million tokens; provider and context-tier prices can differ."
     },
@@ -27,10 +27,10 @@
       "label": "Artificial Analysis Coding Agent Index",
       "url": "https://artificialanalysis.ai/agents/coding-agents",
       "version": "2.1",
-      "observedAt": "2026-12-31T18:37:39.555Z",
-      "lastSuccessAt": "2026-12-31T18:37:39.555Z",
+      "observedAt": "2027-01-01T00:20:07.740Z",
+      "lastSuccessAt": "2027-01-01T00:20:07.740Z",
       "status": "ok",
-      "note": "Direct AA public leaderboard v2.1; 36 catalog models matched from 75 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
+      "note": "Direct AA public leaderboard v2.1; 35 catalog models matched from 75 evaluation variants. Each model retains its highest measured score with that exact configuration and task cost. Unmatched or incomplete evaluations are excluded. Observation time is collection time, not evaluation time."
     },
     {
       "id": "terminal-bench",
@@ -58,7 +58,7 @@
       "url": "https://openrouter.ai/rankings",
       "version": null,
       "observedAt": "2026-12-30T00:00:00.000Z",
-      "lastSuccessAt": "2026-12-31T18:37:39.555Z",
+      "lastSuccessAt": "2027-01-01T00:20:07.740Z",
       "status": "ok",
       "note": "Published seven-day OpenRouter prompt + completion tokens through 2026-12-30 (UTC daily buckets). 17/20 published ranking rows mapped; unlisted models are unknown, not zero. Private and provider-direct traffic are excluded. Previous-week totals and daily history are not supplied."
     }
@@ -4492,8 +4492,8 @@
       "provider": "Google",
       "url": "https://openrouter.ai/google/gemma-3-4b-it",
       "context": 131072,
-      "inputPrice": 0.049999999999999996,
-      "outputPrice": 0.09999999999999999,
+      "inputPrice": 0.04,
+      "outputPrice": 0.049999999999999996,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -4584,8 +4584,8 @@
       "provider": "Google",
       "url": "https://openrouter.ai/google/gemma-4-31b-it",
       "context": 262144,
-      "inputPrice": 0.059,
-      "outputPrice": 0.098,
+      "inputPrice": 0.079,
+      "outputPrice": 0.13199999999999998,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -5055,8 +5055,8 @@
       "provider": "Meta",
       "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
       "context": 131072,
-      "inputPrice": 0.02,
-      "outputPrice": 0.04,
+      "inputPrice": 0.049999999999999996,
+      "outputPrice": 0.08,
       "intelligence": null,
       "coding": null,
       "agentic": null,
@@ -10224,7 +10224,7 @@
       "provider": "Qwen",
       "url": "https://openrouter.ai/qwen/qwen3.6-27b",
       "context": 262144,
-      "inputPrice": 0.44999999999999996,
+      "inputPrice": 0.32,
       "outputPrice": 3.1999999999999997,
       "intelligence": null,
       "coding": null,
@@ -11942,7 +11942,7 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "intelligence": 35.0122962959703,
-      "coding": 41.6396947974367,
+      "coding": null,
       "agentic": null,
       "aaIntelligence": {
         "id": "grok-4-7-high",
@@ -11956,17 +11956,7 @@
         "costPerTask": 6.18359556537658,
         "url": "https://artificialanalysis.ai/models/grok-4-7-high"
       },
-      "aaCoding": {
-        "id": "7989f86ae8d744efb7608655672ab296",
-        "name": "Grok 4.7 (Xhigh)",
-        "provider": "SpaceXAI",
-        "agent": "Grok Build",
-        "version": "2.1",
-        "score": 41.6396947974367,
-        "costPerTask": 15.3499017442707,
-        "timePerTask": 2197.9586924351,
-        "url": "https://artificialanalysis.ai/agents/coding-agents"
-      },
+      "aaCoding": null,
       "speed": 53,
       "latency": 2.443,
       "speedProvider": "SpaceXAI",
